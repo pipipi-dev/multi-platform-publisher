@@ -26,10 +26,10 @@
   "author": "pipipi-dev",
   "license": "MIT",
   "dependencies": {
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "dotenv": "^16.6.1",
     "gray-matter": "^4.0.3",
-    "js-yaml": "^4.3.2"
+    "js-yaml": "^4.3.3"
   },
   "devDependencies": {
     "@qiita/qiita-cli": "^1.12.0",
